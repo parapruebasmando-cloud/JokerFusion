@@ -1,0 +1,18 @@
+{
+  "id": "JokerFusion",
+  "name": "Joker Fusion",
+  "display_name": "Joker Fusion",
+  "author": [
+    "Joker Fusion"
+  ],
+  "description": "Fusiona comodines, descubre Divinos y juega con barajas especiales.",
+  "prefix": "jfus",
+  "main_file": "main.lua",
+  "version": "0.73.2",
+  "priority": 100,
+  "badge_colour": "397A68",
+  "badge_text_colour": "FFFFFF",
+  "dependencies": [
+    "Steamodded (>=1.0.0~BETA-0711a)"
+  ]
+}
